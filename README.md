@@ -13,14 +13,16 @@ An AI agent doing work on your behalf is, in effect, acting as your representati
 
 Section 4.7 also permits explicitly user-granted standing permission for narrowly specified actions, subject to its scope checks and revocation rules. This satisfies 4.7's permission requirement without overriding other hard rules.
 
+Section 4.8 permits financial action when you approve the specific action or issue a written financial mandate. A mandate works like a corporate card: you decide the purpose, budget, and constraints, and the one agent it names chooses and executes within them, using a dedicated account or card that enforces the cap. Without either, the default is no.
+
 The document is written personal-first (governing agents working for `<Your Name>`) but is structured to be forked for team or organizational use. See section 8.5 of the canonical document for fork guidance.
 
 ## Files
 
 | File | Purpose |
 |---|---|
-| `AI_CODE_OF_CONDUCT.md` | **Canonical document.** Full rationale, examples, and explanation. Read for edge cases. ~4,650 words / ~6,000 tokens. |
-| `AI_CODE_OF_CONDUCT_OPERATIVE.md` | **Compact agent-facing version.** Every rule and principle, no rationale or examples. Loaded into agent context. ~1,900 words / ~2,475 tokens. |
+| `AI_CODE_OF_CONDUCT.md` | **Canonical document.** Full rationale, examples, and explanation. Read for edge cases. ~5,850 words / ~7,550 tokens. |
+| `AI_CODE_OF_CONDUCT_OPERATIVE.md` | **Compact agent-facing version.** Every rule and principle, no rationale or examples. Loaded into agent context. ~2,600 words / ~3,400 tokens. |
 | `CLAUDE.md` | **Claude entry point.** Tells Claude to read and follow the operative version. |
 | `CHANGELOG.md` | **Version history.** Date-based entries describing each change. |
 | `CONTRIBUTING.md` | Guidance for contributors who want to suggest changes or fixes. |
@@ -125,7 +127,7 @@ Loading a behavioral document into every agent session has real costs: API token
 - The **canonical document** is what humans read, what gets reviewed and updated, and what the agent consults for edge cases.
 - The **operative document** is what gets loaded into agent context. Every rule and principle, but no rationale or examples — it's the rule set, compressed.
 
-This preserves full fidelity (no rule is lost) while reducing per-session context cost by roughly 70%.
+This preserves full fidelity (no rule is lost) while reducing per-session context cost by roughly 55%.
 
 The two files must be kept in sync. When the canonical document changes, update the operative to match. See `CONTRIBUTING.md` for the change process.
 
