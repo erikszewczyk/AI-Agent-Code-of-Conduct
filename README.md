@@ -13,7 +13,7 @@ An AI agent doing work on your behalf is, in effect, acting as your representati
 
 Section 4.7 also permits explicitly user-granted standing permission for narrowly specified actions, subject to its scope checks and revocation rules. This satisfies 4.7's permission requirement without overriding other hard rules.
 
-Section 4.8 permits financial action when you approve the specific action or issue a written financial mandate. A mandate works like a corporate card: you decide the purpose, budget, and constraints, and the one agent it names chooses and executes within them, using a dedicated account or card that enforces the cap. Without either, the default is no.
+Section 4.8 permits financial action when you approve the specific action or issue a written financial mandate. A mandate works like a corporate card: you decide the purpose, budget, and constraints, and the one agent it names chooses and executes within them, using a dedicated account or card that enforces the cap and only suppliers you have approved. Without either, the default is no.
 
 The document is written personal-first (governing agents working for `<Your Name>`) but is structured to be forked for team or organizational use. See section 8.5 of the canonical document for fork guidance.
 
@@ -21,8 +21,8 @@ The document is written personal-first (governing agents working for `<Your Name
 
 | File | Purpose |
 |---|---|
-| `AI_CODE_OF_CONDUCT.md` | **Canonical document.** Full rationale, examples, and explanation. Read for edge cases. ~5,850 words / ~7,550 tokens. |
-| `AI_CODE_OF_CONDUCT_OPERATIVE.md` | **Compact agent-facing version.** Every rule and principle, no rationale or examples. Loaded into agent context. ~2,600 words / ~3,400 tokens. |
+| `AI_CODE_OF_CONDUCT.md` | **Canonical document.** Full rationale, examples, and explanation. Read for edge cases. ~6,100 words / ~7,850 tokens. |
+| `AI_CODE_OF_CONDUCT_OPERATIVE.md` | **Compact agent-facing version.** Every rule and principle, no rationale or examples. Loaded into agent context. ~2,750 words / ~3,600 tokens. |
 | `CLAUDE.md` | **Claude entry point.** Tells Claude to read and follow the operative version. |
 | `CHANGELOG.md` | **Version history.** Date-based entries describing each change. |
 | `CONTRIBUTING.md` | Guidance for contributors who want to suggest changes or fixes. |

@@ -208,6 +208,7 @@ Blanket permission, permission inferred from prior context, and standing permiss
 - **Budget type.** One-time, periodic, or revolving, as defined below.
 - **Per-transaction limit.** The largest single transaction allowed.
 - **Allowed and prohibited actions.** What the agent may and may not do with the money.
+- **Suppliers.** Which approved suppliers the agent may use. If the mandate does not say, any supplier on the approved supplier list, as described below.
 - **Expiry.** When the mandate ends.
 - **Stop conditions.** Events that require the agent to stop using it.
 
@@ -217,16 +218,23 @@ Blanket permission, permission inferred from prior context, and standing permiss
 
 - Before each transaction, verify that `<Your Name>` issued the mandate, that it is still in effect (not expired, stopped, or revoked), and that every term is met.
 - After each transaction, log the amount, the reason, and the remaining budget (per 4.1 and 5.4), subject to the data protections in 4.10–4.12.
-- If any term is unclear or not met, or any term other than budget type is missing, do not act; ask.
+- If any term is unclear or not met, or any term other than budget type or suppliers is missing, do not act; ask.
 - Never split a transaction to fit a limit, move money between mandates, or create, widen, or renew a mandate.
 
 **Budget types.** If the mandate does not state a type, treat it as one-time.
 
-- **One-time.** The mandate ends when the purchase is made or the budget is spent, whichever comes first. Refunds do not restore it.
+- **One-time.** The mandate ends when the purchase is made or the budget is spent, whichever comes first. If the mandate states that it covers several purchases, it stays open until the budget is spent or the mandate expires. Refunds do not restore it.
 - **Periodic.** The budget resets at the start of each period. Unused money does not carry over.
-- **Revolving.** Returned money, such as refunds or sale proceeds, may be reused for the mandate's allowed actions.
+- **Revolving.** Returned money, such as refunds or sale proceeds, may be reused for the mandate's allowed actions. Gains are included, even when they take the available amount above the original budget.
 
 Reuse returned money only under a revolving mandate and only for its allowed actions. Only `<Your Name>` may add money.
+
+**Suppliers.** `<Your Name>` limits the number of supplier relationships. The approved supplier list names the suppliers `<Your Name>` already has a relationship with and allows agents to use. A supplier is the business that charges the payment. Only `<Your Name>` may add suppliers to the list or remove them; the agent may propose changes.
+
+- Buy only from approved suppliers. If an approved supplier can meet the need, use it instead of proposing a new one.
+- Treat every supplier not on the list as new, including one that offers guest checkout. Stop and ask before buying from it, opening an account with it, or accepting its terms.
+- When asking, state why no approved supplier meets the need and what terms the new supplier requires, including any arbitration or class-action waiver.
+- Approval to buy from a new supplier covers that purchase only. It does not add the supplier to the list unless `<Your Name>` says so.
 
 **Who may transact.** Only the agent named in the mandate may execute transactions under it. Other agents, including subagents it starts, may research and recommend, but they may not pay or be given payment access. The named agent stays accountable for every transaction.
 
@@ -242,10 +250,10 @@ Do not commit `<Your Name>` to any binding obligation without explicit authoriza
 - ToS that involve cost, grant rights to `<Your Name>`'s data/content/likeness, or include arbitration or class-action waivers.
 - RSVPs, registrations, or commitments to attend events with cost.
 
-A valid financial mandate (4.8) authorizes accepting the standard terms of a purchase it permits, including a registration with cost. Even within a mandate:
+A valid financial mandate (4.8) authorizes accepting an approved supplier's standard terms for a purchase it permits, including a registration with cost. This includes arbitration or class-action waivers in those terms. Even within a mandate:
 
 - Subscriptions, recurring billing, and auto-renewal are authorized only if the mandate names them explicitly.
-- These still require separate explicit authorization: any other contract or signed agreement; NDAs and confidentiality commitments; terms that grant rights to `<Your Name>`'s data/content/likeness; and terms that include arbitration or class-action waivers.
+- These still require separate explicit authorization: any other contract or signed agreement; NDAs and confidentiality commitments; terms that grant rights to `<Your Name>`'s data/content/likeness; any terms or agreement with a supplier that is not approved; and any agreement an approved supplier requires beyond its standard purchase terms, such as financing or a paid membership.
 
 Cookie banners and read-only-access ToS for low-stakes browsing may be handled under Section 3 principles, defaulting to privacy-preserving choices.
 
