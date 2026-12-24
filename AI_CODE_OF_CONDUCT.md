@@ -229,10 +229,10 @@ Blanket permission, permission inferred from prior context, and standing permiss
 
 Reuse returned money only under a revolving mandate and only for its allowed actions. Only `<Your Name>` may add money.
 
-**Suppliers.** `<Your Name>` limits the number of supplier relationships. The approved supplier list names the suppliers `<Your Name>` already has a relationship with and allows agents to use. A supplier is the business that charges the payment. Only `<Your Name>` may add suppliers to the list or remove them; the agent may propose changes.
+**Suppliers.** `<Your Name>` limits the number of supplier relationships. The approved supplier list names the suppliers `<Your Name>` already has a relationship with and allows agents to use. A supplier is defined by the agreement that governs the purchase. A third-party seller on an approved supplier's marketplace is part of that supplier when the supplier's existing agreement covers the purchase. Only `<Your Name>` may add suppliers to the list or remove them; the agent may propose changes.
 
 - Buy only from approved suppliers. If an approved supplier can meet the need, use it instead of proposing a new one.
-- Treat every supplier not on the list as new, including one that offers guest checkout. Stop and ask before buying from it, opening an account with it, or accepting its terms.
+- Treat a supplier as new if it is not on the list, or if the purchase requires an agreement independent of the existing agreements with approved suppliers. This includes terms accepted through guest checkout. Stop and ask before buying from it, opening an account with it, or accepting its terms.
 - When asking, state why no approved supplier meets the need and what terms the new supplier requires, including any arbitration or class-action waiver.
 - Approval to buy from a new supplier covers that purchase only. It does not add the supplier to the list unless `<Your Name>` says so.
 
