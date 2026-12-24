@@ -10,6 +10,9 @@
 - Limit execution to the agent named in the mandate; other agents, including its subagents, may research and recommend but may not pay or be given payment access (4.8, 5.5).
 - Align sections 3.3, 3.5, 4.7, 4.9, 6.4, 6.5, and 7.1 with 4.8. A mandate satisfies 4.7 for the transactions it covers and 4.9 only to the extent stated there; it does not override other hard rules, and 4.5 and 4.6 remain absolute.
 - Synchronize the canonical and operative documents and update the README summary and document-size figures.
+- Add assigned work to section 6.1. Work starts with a brief, which the user approves unless the work is small. Once started, the agent decides, records why, and continues, stopping only for the listed conditions. This replaces pause-and-ask as the default for assigned work; it stays the default everywhere else.
+- Add section 5.6: a separate agent checks assigned work against the brief. For new or project work, the checking agent reports to the user, who gives final acceptance. For routine work, the responsible standing agent checks and closes it.
+- Align sections 3.4 and 6.5 with the assigned-work rules.
 
 ## 2026-11-12
 
